@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بطاقتي اليومية</title>
+<meta name="claude:search" content="صفحة بطاقات تحفيزية لطلاب المرحلة الإعدادية تُفتح بمسح باركود. يكتب الطالب اسمه، يختار مزاجه، ثم يفتح هدية تكشف بطاقة فيها مقولة داعمة وتحدٍّ صغير وصورة متحركة. تُجمع البطاقات في ألبوم من 60 بطاقة دون تكرار. تشبه بطاقات الحظ أو صندوق المفاجآت اليومي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e9f6ff;--ink:#22183d;--soft:#5b5275;--panel:rgba(255,255,255,.82);--line:rgba(120,110,160,.22);--acc:#ff5a36;--mc:#ff5a36}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:transparent;color:var(--ink);font:17px/1.6 Tajawal,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.ttl{font-family:Lalezar,Tajawal,sans-serif;font-weight:400;line-height:1.15;margin:0}
+button{font:inherit;cursor:pointer;border:0;color:inherit}
+button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.scr{display:none;max-width:520px;margin:0 auto;padding:22px 18px 40px;min-height:100vh;flex-direction:column;gap:18px}
+.scr.on{display:flex}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#sky{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(#a9dcff 0%,#d8efff 45%,#fff3f6 100%)}
+#sky .rb{position:absolute;left:50%;top:6vh;width:min(150vw,980px);transform:translateX(-50%);opacity:.6;animation:glow 6s ease-in-out infinite}
+@keyframes glow{50%{opacity:.85}}
+#sky .cl{position:absolute;width:150px;animation:cl 38s linear infinite}
+@keyframes cl{from{transform:translateX(110vw)}to{transform:translateX(-200px)}}
+#sky .hills{position:absolute;bottom:0;left:0;width:100%;height:30vh;min-height:170px}
+#sky .p{position:absolute;top:-20px;animation:fall linear infinite}
+#sky .sn{width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 5px #8cc4ee}
+#sky .pt{width:11px;height:8px;border-radius:80% 0 80% 0;background:#ffa3c4}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(540deg)}}
+#sky .fl{transform-box:fill-box;transform-origin:center bottom;animation:sway 3s ease-in-out infinite alternate}
+@keyframes sway{to{transform:rotate(7deg)}}
+.hero{background:rgba(255,255,255,.72)!important;color:var(--ink)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:2px solid #fff}
+.hero h1{background:linear-gradient(90deg,#e8384f,#f28c28,#e0b100,#2bb673,#2e86de,#7d5fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .dots{display:none}
+.hero .from{margin:0 0 6px!important;font-weight:800;color:#e8384f;font-size:16px}
+.greet{background:rgba(255,255,255,.6);border-radius:22px;padding:14px 16px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.greet h2{background:linear-gradient(90deg,#e8384f,#f28c28,#2bb673,#2e86de,#7d5fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+</style>
+<div id="sky" aria-hidden="true">
+<svg class="rb" viewBox="0 0 400 210"><g fill="none" stroke-width="13" stroke-linecap="round">
+<path d="M20 205a180 180 0 0 1 360 0" stroke="#ff5a5f"/><path d="M33 205a167 167 0 0 1 334 0" stroke="#ff9f43"/><path d="M46 205a154 154 0 0 1 308 0" stroke="#feca57"/><path d="M59 205a141 141 0 0 1 282 0" stroke="#1dd1a1"/><path d="M72 205a128 128 0 0 1 256 0" stroke="#54a0ff"/><path d="M85 205a115 115 0 0 1 230 0" stroke="#5f27cd"/></g></svg>
+<svg class="cl" style="top:9vh;animation-delay:-8s" viewBox="0 0 150 60"><g fill="#fff"><ellipse cx="50" cy="40" rx="45" ry="18"/><ellipse cx="80" cy="28" rx="34" ry="24"/><ellipse cx="110" cy="42" rx="34" ry="16"/></g></svg>
+<svg class="cl" style="top:26vh;width:110px;animation-duration:52s;animation-delay:-30s;opacity:.85" viewBox="0 0 150 60"><g fill="#fff"><ellipse cx="50" cy="40" rx="45" ry="18"/><ellipse cx="80" cy="28" rx="34" ry="24"/><ellipse cx="110" cy="42" rx="34" ry="16"/></g></svg>
+<svg class="hills" viewBox="0 0 400 120" preserveAspectRatio="none"><path d="M0 60 Q90 10 200 55 T400 40 V120 H0Z" fill="#9ee6b8"/><path d="M0 60 Q90 10 200 55 T400 40 V52 Q300 40 200 66 Q90 24 0 72Z" fill="#fff" opacity=".9"/><path d="M0 90 Q120 50 240 88 T400 80 V120 H0Z" fill="#5cc98a"/></svg>
+<svg class="hills" viewBox="0 0 400 120" preserveAspectRatio="xMidYMax meet" style="height:24vh;min-height:130px">
+<g class="fl"><path d="M60 120 V96" stroke="#2f9e5f" stroke-width="2"/><circle cx="60" cy="94" r="5" fill="#ff7eb3"/><circle cx="60" cy="94" r="2" fill="#feca57"/></g>
+<g class="fl" style="animation-delay:-1s"><path d="M110 120 V100" stroke="#2f9e5f" stroke-width="2"/><circle cx="110" cy="98" r="5" fill="#feca57"/><circle cx="110" cy="98" r="2" fill="#ff9f43"/></g>
+<g class="fl" style="animation-delay:-2s"><path d="M290 120 V94" stroke="#2f9e5f" stroke-width="2"/><circle cx="290" cy="92" r="6" fill="#a29bfe"/><circle cx="290" cy="92" r="2" fill="#fff"/></g>
+<g class="fl" style="animation-delay:-.5s"><path d="M340 120 V100" stroke="#2f9e5f" stroke-width="2"/><circle cx="340" cy="98" r="5" fill="#ff5a5f"/><circle cx="340" cy="98" r="2" fill="#feca57"/></g>
+<g class="fl" style="animation-delay:-1.5s"><path d="M200 120 V102" stroke="#2f9e5f" stroke-width="2"/><circle cx="200" cy="100" r="5" fill="#54a0ff"/><circle cx="200" cy="100" r="2" fill="#fff"/></g></svg>
+</div>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--soft);font-size:14px}
+.pill{background:var(--panel);border:2px solid var(--line);border-radius:99px;padding:8px 16px;font-weight:700;min-height:44px}
+.hero{background:var(--acc);color:#fff;border-radius:28px;padding:26px 22px;position:relative;overflow:hidden}
+.hero h1{font-size:44px}
+.hero p{margin:8px 0 0;font-size:17px;opacity:.95}
+.hero .dots{position:absolute;inset:auto -20px -30px auto;width:160px;opacity:.25}
+label{font-weight:800;display:block;margin-bottom:6px}
+input[type=text]{width:100%;font:inherit;font-size:20px;padding:14px 16px;border-radius:16px;border:2px solid var(--line);background:var(--panel);color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opt{background:var(--panel);border:3px solid var(--line);border-radius:18px;padding:16px;font-weight:800;font-size:19px;min-height:64px}
+.opt[aria-pressed=true]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,var(--panel))}
+.big{background:var(--ink);color:var(--bg);border-radius:18px;padding:16px;font-size:20px;font-weight:800;min-height:58px;width:100%}
+.big:disabled{opacity:.35;cursor:default}
+.note{font-size:13px;color:var(--soft);text-align:center}
+</style>
+<section class="scr" id="s-setup">
+  <div class="hero">
+    <p class="from">من قلب معلمتكم ومربّيتكم منى مصطفى</p>
+    <h1>إلى طلابي الأحبّاء في <span style="white-space:nowrap">الثامن ج</span></h1>
+    <p>كتبتُ لكم هذه البطاقات بكل محبة، لأنّ كل واحد منكم يستحق كلمة تضيء يومه. امسحوا الباركود كل يوم، وهديتكم بانتظاركم.</p>
+    <svg class="dots" viewBox="0 0 100 100"><g fill="#fff"><circle cx="20" cy="20" r="8"/><circle cx="50" cy="20" r="8"/><circle cx="80" cy="20" r="8"/><circle cx="20" cy="50" r="8"/><circle cx="50" cy="50" r="8"/><circle cx="80" cy="50" r="8"/><circle cx="20" cy="80" r="8"/><circle cx="50" cy="80" r="8"/><circle cx="80" cy="80" r="8"/></g></svg>
+  </div>
+  <div><label for="nm">شو اسمك؟</label><input type="text" id="nm" maxlength="20" autocomplete="given-name" placeholder="اسمك الأول"></div>
+  <div><label>أنا…</label><div class="two"><button class="opt" id="gm" aria-pressed="false">طالب</button><button class="opt" id="gf" aria-pressed="false">طالبة</button></div></div>
+  <button class="big" id="go" disabled>يلّا نبدأ</button>
+  <p class="note">اسمك يُحفظ على جهازك فقط، ولا يراه أحد غيرك.</p>
+</section>
+
+<style>
+.greet h2{font-size:38px}
+.greet p{margin:4px 0 0;color:var(--soft)}
+.moods{display:grid;gap:10px}
+.md{display:flex;align-items:center;gap:14px;background:var(--panel);border:3px solid var(--line);border-radius:20px;padding:12px 16px;font-size:21px;font-weight:800;text-align:start;min-height:66px;transition:transform .15s,border-color .15s}
+.md:hover{transform:translateX(-4px);border-color:var(--c)}
+.md .e{font-size:34px;width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,var(--c) 22%,transparent)}
+.stat{display:flex;gap:10px;flex-wrap:wrap}
+.stat span{background:var(--panel);border:2px solid var(--line);border-radius:99px;padding:4px 12px;font-size:14px;font-weight:700}
+</style>
+<section class="scr" id="s-mood">
+  <div class="top"><span id="dayc"></span><button class="pill" id="toAlb1">ألبومي</button></div>
+  <div class="greet"><h2 id="hi"></h2><p id="ask"></p></div>
+  <div class="moods" id="moods"></div>
+</section>
+
+<style>
+#s-gift{justify-content:center;align-items:center;text-align:center}
+#s-gift h2{font-size:34px}
+.boxbtn{background:none;padding:0;width:min(78vw,300px);animation:wob 1.6s ease-in-out infinite}
+.boxbtn svg{width:100%;display:block}
+.boxbtn .lid{transition:transform .6s cubic-bezier(.3,1.6,.5,1),opacity .6s;transform-box:fill-box;transform-origin:center}
+.boxbtn.open{animation:none}
+.boxbtn.open .lid{transform:translateY(-140px) rotate(-25deg);opacity:0}
+.boxbtn.open .body{transition:opacity .4s .25s;opacity:0}
+@keyframes wob{0%,70%,100%{transform:rotate(0)}75%{transform:rotate(-6deg)}80%{transform:rotate(6deg)}85%{transform:rotate(-4deg)}90%{transform:rotate(3deg)}}
+.cf{position:fixed;width:12px;height:16px;border-radius:3px;pointer-events:none;top:50%;left:50%;animation:cf 1.3s cubic-bezier(.2,.7,.4,1) forwards}
+@keyframes cf{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+</style>
+<section class="scr" id="s-gift">
+  <h2 id="gtitle"></h2>
+  <button class="boxbtn" id="box" aria-label="افتح الهدية">
+    <svg viewBox="0 0 200 200">
+      <g class="body"><rect x="30" y="90" width="140" height="100" rx="10" fill="var(--mc)"/><rect x="88" y="90" width="24" height="100" fill="#ffd23f"/></g>
+      <g class="lid"><rect x="20" y="64" width="160" height="34" rx="10" fill="var(--mc)" stroke="#0002" stroke-width="2"/><rect x="88" y="64" width="24" height="34" fill="#ffd23f"/><path d="M100 64 C70 20 40 40 62 60 Z M100 64 C130 20 160 40 138 60 Z" fill="#ffd23f" stroke="#e0a800" stroke-width="3"/></g>
+    </svg>
+  </button>
+  <p class="note" id="gsub"></p>
+</section>
+
+<style>
+.card{background:var(--panel);border-radius:28px;overflow:hidden;border:3px solid var(--mc);box-shadow:0 18px 40px -18px color-mix(in srgb,var(--mc) 70%,transparent);animation:pop .7s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(.6) rotate(-6deg);opacity:0}}
+.scene{background:var(--mc);aspect-ratio:16/9;position:relative}
+.scene svg{width:100%;height:100%;display:block}
+.cbody{padding:20px 22px 22px}
+.cmeta{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:700;color:var(--soft);gap:8px;flex-wrap:wrap}
+.new{background:var(--mc);color:#fff;border-radius:99px;padding:2px 12px}
+.for{font-weight:800;color:var(--mc);margin:12px 0 4px;font-size:18px}
+.quote{font-family:Lalezar,Tajawal,sans-serif;font-size:clamp(26px,6.6vw,34px);line-height:1.35;margin:0}
+.ch{margin-top:16px;border:2px dashed var(--mc);border-radius:18px;padding:12px 14px;display:flex;gap:12px;align-items:flex-start}
+.ch b{display:block;color:var(--mc);font-size:15px}
+.ch svg{flex:none;width:34px;height:34px}
+.sign{margin-top:16px;font-size:14px;color:var(--soft);text-align:center}
+.row{display:flex;gap:10px}
+.row .pill{flex:1}
+</style>
+<section class="scr" id="s-card">
+  <div class="top"><span id="dayc2"></span><button class="pill" id="toAlb2">ألبومي</button></div>
+  <article class="card" id="card"></article>
+</section>
+
+<style>
+.ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.ahead h2{font-size:36px}
+.prog{height:14px;border-radius:99px;background:var(--line);overflow:hidden}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,#ff5a36,#f2a516,#13a89e,#3d8bfd,#7c6cf0);border-radius:99px;transition:width .6s}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.t{aspect-ratio:3/4;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:15px;background:var(--line);color:var(--soft);border:0}
+.t.got{background:var(--c);color:#fff;box-shadow:inset 0 -5px 0 #0002}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--soft)}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;background:var(--c);margin-inline-end:6px;vertical-align:-1px}
+.done{background:var(--acc);color:#fff;border-radius:18px;padding:14px;text-align:center;font-weight:800}
+.lnk{background:none;color:var(--soft);text-decoration:underline;font-size:14px;min-height:44px}
+</style>
+<section class="scr" id="s-album">
+  <div class="top"><button class="pill" id="back">رجوع للبطاقة</button><span id="dayc3"></span></div>
+  <div class="ahead"><h2>ألبومي</h2><b id="cnt"></b></div>
+  <div class="prog"><i id="bar"></i></div>
+  <div id="fin"></div>
+  <div class="grid" id="grid"></div>
+  <div class="legend" id="leg"></div>
+  <button class="lnk" id="reset">لست أنا؟ غيّر الاسم</button>
+</section>
+
+<script>
+{
+const M=[
+{l:'{متحمّس|متحمّسة}',e:'🤩',c:'#ff5a36'},
+{l:'{مرتاح|مرتاحة}، عادي',e:'🙂',c:'#13a89e'},
+{l:'{تعبان|تعبانة}',e:'😴',c:'#7c6cf0'},
+{l:'{قلقان|قلقانة}',e:'😟',c:'#e09400'},
+{l:'{زعلان|زعلانة}',e:'😔',c:'#3d8bfd'}];
+const C=[
+[0,'هذه الطاقة التي {تشعر|تشعرين} بها الآن وقود حقيقي. {وجّهها|وجّهيها} نحو هدف واحد {وسترى|وسترين} العجب.','{اختر|اختاري} مهمة واحدة {وأنجزها|وأنجزيها} قبل نهاية اليوم الدراسي.'],
+[0,'الأيام التي تبدأ بحماس تصنع قصصًا {ستحكيها|ستحكينها} بعد سنين.','{اكتب|اكتبي} هدفًا صغيرًا لليوم على ورقة.'],
+[0,'{أنتَ|أنتِ} فكرة عظيمة لم تكتمل بعد، وكل يوم يضيف إليها سطرًا جديدًا.','{شارك|شاركي} فكرة جديدة في إحدى الحصص.'],
+[0,'الحماس يفتح الباب، والاستمرار هو الذي يدخل. {كن|كوني} الاثنين معًا اليوم.','{أكمل|أكملي} شيئًا {بدأته|بدأتِه} ولم {تنهه|تنهيه}.'],
+[0,'عندما {تتحمس|تتحمسين} لشيء، يتعلّمه دماغك أسرع بكثير. هذه فرصتك!','{اطرح|اطرحي} سؤالًا يثير فضولك في الحصة.'],
+[0,'ابتسامتك اليوم معدية؛ {انشرها|انشريها} {وانظر|وانظري} كيف يتغيّر الصف.','{قل|قولي} كلمة لطيفة لزميل لا {تتحدث|تتحدثين} معه كثيرًا.'],
+[0,'الأبطال لا ينتظرون اللحظة المناسبة؛ يصنعونها. واليوم لحظتك.','{ارفع|ارفعي} يدك للمشاركة مرة واحدة على الأقل.'],
+[0,'حلمك ليس كبيرًا عليك. {أنتَ|أنتِ} فقط في بداية الطريق إليه.','{اكتب|اكتبي} حلمك وخطوة واحدة تقرّبك منه.'],
+[0,'الطاقة التي فيك اليوم قد يحتاجها صديق متعب. {شاركه|شاركيه} القليل منها.','{ساعد|ساعدي} زميلًا في فهم شيء صعب.'],
+[0,'النجاح ليس ضربة حظ؛ إنه حماس يتكرر كل يوم بهدوء.','{رتّب|رتّبي} حقيبتك وجدولك لهذا الأسبوع.'],
+[0,'{أنتَ|أنتِ} في عمر يتشكّل فيه كل شيء. ما {تتعلمه|تتعلمينه} اليوم يبني {من ستكون|من ستكونين} غدًا.','{تعلّم|تعلّمي} معلومة جديدة {وأخبر|وأخبري} بها أحدًا.'],
+[0,'اليوم يومك. لا {تؤجّل|تؤجّلي} الشيء الذي {تعرف|تعرفين} أنك {تقدر|تقدرين} عليه.','{ابدأ|ابدئي} بالواجب الأصعب أولًا.'],
+[1,'الأيام العادية هي التي تُبنى فيها الأشياء العظيمة، طوبة بعد طوبة.','{أنجز|أنجزي} واجبك اليوم دون تأجيل.'],
+[1,'ليس عليك أن {تكون|تكوني} الأفضل اليوم. يكفي أن {تكون|تكوني} أفضل من أمس بقليل.','{حسّن|حسّني} شيئًا صغيرًا في دفترك.'],
+[1,'الهدوء قوة. من يعرف كيف يهدأ، يعرف كيف يفكّر بوضوح.','{خذ|خذي} ثلاثة أنفاس عميقة قبل أي مهمة صعبة.'],
+[1,'خطوة صغيرة كل يوم تصنع فرقًا كبيرًا في آخر السنة. لا {تستهن|تستهيني} بها.','{راجع|راجعي} درس اليوم عشر دقائق فقط.'],
+[1,'{أنتَ|أنتِ} {مهمّ|مهمّة} أكثر مما {تظن|تظنين}؛ في صفّك مكان لا يملؤه أحد غيرك.','{اشكر|اشكري} شخصًا ساعدك هذا الأسبوع.'],
+[1,'الفضول أذكى عادة يمكن أن {تمتلكها|تمتلكيها}. {اسأل|اسألي} دائمًا: لماذا؟','{ابحث|ابحثي} عن جواب سؤال يحيّرك.'],
+[1,'لا {تقارن|تقارني} نفسك بأحد. لكل شخص ساعة مختلفة، وساعتك تعمل جيدًا.','{اكتب|اكتبي} ثلاثة أشياء {تجيدها|تجيدينها}.'],
+[1,'العقل مثل العضلة؛ كلما {درّبته|درّبتِه} صار أقوى.','{حلّ|حلّي} سؤالًا إضافيًا واحدًا اليوم.'],
+[1,'الإنسان المنظَّم لا يركض خلف الوقت؛ الوقت يمشي معه.','{جهّز|جهّزي} أغراض الغد قبل النوم.'],
+[1,'الكلمة الطيبة لا تكلّف شيئًا، لكنها قد تصنع يوم إنسان كاملًا.','{امدح|امدحي} عمل زميل بصدق.'],
+[1,'{ثق|ثقي} بالطريق حتى لو كان بطيئًا. البذرة لا تصير شجرة في يوم.','{لاحظ|لاحظي} شيئًا {تحسّنتَ|تحسّنتِ} فيه هذا الشهر.'],
+[1,'اليوم صفحة جديدة، و{أنتَ من يكتبها|أنتِ من تكتبها}.','{ابدأ|ابدئي} يومك بترتيب مكانك في الصف.'],
+[2,'التعب لا يعني الفشل؛ يعني أنك {تحاول|تحاولين}. وهذا بحد ذاته رائع.','{اشرب|اشربي} ماءً {وتحرّك|وتحرّكي} قليلًا في الاستراحة.'],
+[2,'ليس مطلوبًا أن {تنجز|تنجزي} كل شيء اليوم. مهمة واحدة جيدة تكفي.','{اختر|اختاري} أهم مهمة {وأجّل|وأجّلي} الباقي قليلًا.'],
+[2,'حتى الهاتف يحتاج شحنًا. النوم الجيد ليس كسلًا، إنه استعداد.','{نم|نامي} الليلة مبكرًا نصف ساعة.'],
+[2,'الخطوة البطيئة ما زالت خطوة إلى الأمام.','{أنجز|أنجزي} ولو جزءًا صغيرًا من واجبك.'],
+[2,'الأيام الصعبة تمرّ، والذين يصبرون فيها يخرجون منها أقوى.','{تذكّر|تذكّري} يومًا صعبًا {تجاوزتَه|تجاوزتِه} من قبل.'],
+[2,'{خذ|خذي} استراحة، لكن لا {تستسلم|تستسلمي}. الفرق بينهما كبير.','{خذ|خذي} خمس دقائق هدوء بلا شاشة.'],
+[2,'عقلك متعب لأنه يعمل كثيرًا. {كافئه|كافئيه} بشيء {تحبه|تحبينه}.','{استمع|استمعي} لشيء يريحك بعد المدرسة.'],
+[2,'لا بأس أن {تطلب|تطلبي} المساعدة. الأقوياء يعرفون متى يقولون: ساعدوني.','{اسأل|اسألي} المعلم عن نقطة لم {تفهمها|تفهميها}.'],
+[2,'حتى الشمس تغيب كل يوم، لترجع في الصباح أجمل.','{أطفئ|أطفئي} الشاشة قبل النوم بنصف ساعة.'],
+[2,'الطاقة تعود عندما {تتحرك|تتحركين}، لا عندما {تنتظرها|تنتظرينها}.','{امشِ|امشي} قليلًا في الاستراحة بدل الجلوس.'],
+[2,'{أنتَ تفعل|أنتِ تفعلين} أكثر مما {تتخيل|تتخيلين}. {توقّف|توقّفي} لحظة {وانظر|وانظري} إلى أين {وصلتَ|وصلتِ}.','{اكتب|اكتبي} شيئًا واحدًا {أنجزتَه|أنجزتِه} هذا الأسبوع.'],
+[2,'الإصرار ليس ألّا {تتعب|تتعبي}؛ الإصرار أن {تتعب|تتعبي} {وتكمل|وتكملي}.','{أكمل|أكملي} الحصة الأخيرة بتركيز كامل.'],
+[3,'القلق يعني أن الأمر يهمّك. {استعمل|استعملي} هذا الاهتمام للاستعداد، لا للخوف.','{اكتب|اكتبي} ما يقلقك، وبجانبه خطوة واحدة لحلّه.'],
+[3,'{تنفّس|تنفّسي}: شهيق أربع ثوانٍ، حبس أربع، زفير أربع. عقلك سيهدأ، {جرّب|جرّبي}.','{كرّر|كرّري} هذا التنفّس ثلاث مرات الآن.'],
+[3,'معظم ما نخاف منه لا يحدث أبدًا. وما يحدث، نكون أقوى منه.','{تذكّر|تذكّري} مرة {خفتَ|خفتِ} فيها ثم مرّ الأمر بسلام.'],
+[3,'الشجاعة ليست غياب الخوف؛ الشجاعة أن {تخاف|تخافي} {وتتقدّم|وتتقدّمي} رغم ذلك.','{افعل|افعلي} اليوم شيئًا صغيرًا {تتردّد|تتردّدين} فيه.'],
+[3,'الامتحان يقيس ورقة في يوم واحد، لا يقيس قيمتك ولا مستقبلك.','{قسّم|قسّمي} المادة إلى أجزاء صغيرة {وابدأ|وابدئي} بأولها.'],
+[3,'{لستَ وحدك|لستِ وحدك}. كل من حولك يقلق من شيء ما، حتى لو لم يقل.','{تحدّث|تحدّثي} مع شخص {تثق|تثقين} به عمّا يشغلك.'],
+[3,'الأخطاء ليست نهاية الطريق، إنها الطريقة التي يتعلّم بها الدماغ.','{راجع|راجعي} خطأً واحدًا {وافهم|وافهمي} سببه.'],
+[3,'{ركّز|ركّزي} على ما {تستطيع|تستطيعين} التحكّم به، {واترك|واتركي} الباقي.','{حدّد|حدّدي} شيئًا واحدًا بيدك تغييره اليوم.'],
+[3,'{أنتَ مستعد|أنتِ مستعدة} أكثر مما {تظن|تظنين}. عقلك يحفظ أكثر مما {تتوقع|تتوقعين}.','{اشرح|اشرحي} الدرس لنفسك بصوت مسموع.'],
+[3,'الخوف صوت عالٍ، لكنه ليس دائمًا صوتًا صادقًا.','{قل|قولي} لنفسك: أنا {قادر|قادرة} وسأحاول.'],
+[3,'كل خبير كان يومًا مبتدئًا خائفًا، مثلك تمامًا.','{اسأل|اسألي} سؤالك حتى لو {ظننته|ظننتِه} بسيطًا.'],
+[3,'غدًا سيبدو هذا الأمر أصغر بكثير مما يبدو الآن.','{اعمل|اعملي} ساعة واحدة {وكافئ|وكافئي} نفسك بعدها.'],
+[4,'الحزن ضيف، لا ساكن دائم. سيرحل، {وتبقى أنتَ|وتبقين أنتِ}.','{افعل|افعلي} اليوم شيئًا صغيرًا {تحبه|تحبينه}.'],
+[4,'قيمتك لا تنقص بعلامة سيئة، ولا بيوم سيئ، ولا بكلمة جارحة.','{اكتب|اكتبي} صفة جميلة فيك.'],
+[4,'مسموح أن {تزعل|تزعلي}. المهم ألّا {تبقى|تبقي} وحدك مع زعلك.','{احكِ|احكي} لشخص {تحبه|تحبينه} كيف {تشعر|تشعرين}.'],
+[4,'{أنتَ|أنتِ} أقوى من هذا اليوم، وقد {تجاوزتَ|تجاوزتِ} أيامًا أصعب منه.','{تذكّر|تذكّري} إنجازًا {تفخر|تفخرين} به.'],
+[4,'حتى الوردة تحتاج المطر لتكبر. ربما هذا يوم المطر في حياتك.','{اخرج|اخرجي} إلى الهواء الطلق ولو دقائق.'],
+[4,'لا يلزمك أن {تكون سعيدًا|تكوني سعيدة} طوال الوقت {لتكون|لتكوني} إنسانًا رائعًا.','{كن لطيفًا|كوني لطيفة} مع نفسك كما {تكون|تكونين} مع صديق.'],
+[4,'الفشل حدث، وليس اسمك. {أنتَ من يقرّر|أنتِ من تقرّر} ماذا يحدث بعده.','{خطّط|خطّطي} لخطوة واحدة {تصلح|تصلحين} بها ما حدث.'],
+[4,'كل بداية جديدة تأتي من نهاية شيء آخر.','{اكتب|اكتبي} ما {تريد|تريدين} أن يتغيّر هذا الأسبوع.'],
+[4,'هناك أشخاص يفرحون لمجرد وجودك، حتى لو لم يقولوها.','{أرسل|أرسلي} رسالة لطيفة لشخص {تحبه|تحبينه}.'],
+[4,'النجوم لا تظهر إلا في الظلام. وربما هذا وقتك {لتلمع|لتلمعي}.','{ساعد|ساعدي} شخصًا آخر، {وستشعر|وستشعرين} بتحسّن.'],
+[4,'لا {تصدّق|تصدّقي} كل فكرة حزينة تمرّ في رأسك. الأفكار ليست حقائق.','{بدّل|بدّلي} فكرة سلبية بجملة إيجابية واحدة.'],
+[4,'غدًا يوم جديد، وقلبك يستحق فرصة أخرى.','{نم|نامي} مبكرًا {واستيقظ|واستيقظي} على بداية جديدة.']];
+const R=[["8ugxz", "سارة", "f"], ["umnv2", "رسل", "f"], ["dl9ds", "بشار", "m"], ["el62o", "راما", "f"], ["5bf41", "مراد", "m"], ["k5i93", "آلاء", "f"], ["l98p2", "آلاء", "f"], ["fnyhg", "أمجد", "m"], ["rgo5j", "أروى", "f"], ["8fcwl", "بيلسان", "f"], ["gnw6c", "جنات", "f"], ["vyb3r", "حلا", "f"], ["833qp", "ليان", "f"], ["tltld", "مهدي", "m"], ["ringi", "محمد", "m"], ["yjz0m", "مصطفى", "m"], ["cw36a", "مصطفى", "m"], ["kcn03", "نورسان", "f"], ["sbuos", "عثمان", "m"], ["u564x", "فرات", "m"], ["m5bij", "رؤى", "f"], ["g0oys", "تيا", "f"], ["utvty", "تيماء", "f"], ["1rbzt", "حسن", "m"], ["tr40x", "آدم", "m"], ["0jj6h", "ريماس", "f"], ["x1dr8", "تولين", "f"]];
+const N=C.length,$=id=>document.getElementById(id);
+const code=(location.hash||'').slice(1).toLowerCase(),me=R.findIndex(r=>r[0]===code);
+const K=me>=0?'bitaqa_s_'+code:'bitaqa_v1';
+let S;try{S=JSON.parse(localStorage.getItem(K))}catch(e){}
+S=S||{};S.seen=S.seen||{};S.days=S.days||[];
+if(me>=0){S.name=R[me][1];S.g=R[me][2]}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const g=s=>s.replace(/\{([^|{}]*)\|([^{}]*)\}/g,(_,m,f)=>S.g==='f'?f:m);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
+const show=id=>{document.querySelectorAll('.scr').forEach(s=>s.classList.toggle('on',s.id===id));scrollTo(0,0)};
+let cur=null;
+
+/* scenes */
+const SC=[
+c=>`<svg viewBox="0 0 320 180"><style>.st{animation:fall 2.4s linear infinite}.rk{animation:bob 1.6s ease-in-out infinite}.fl{transform-box:fill-box;transform-origin:top;animation:fl .18s alternate infinite}@keyframes fall{from{transform:translateY(-40px)}to{transform:translateY(200px)}}@keyframes bob{50%{transform:translateY(-10px)}}@keyframes fl{to{transform:scaleY(1.4)}}</style>${[20,70,120,200,250,290,45,230].map((x,i)=>`<circle class="st" style="animation-delay:-${i*.3}s" cx="${x}" cy="${(i*37)%160}" r="${i%3?2:3}" fill="#fff" opacity=".8"/>`).join('')}<g class="rk"><path class="fl" d="M150 122 Q160 158 170 122Z" fill="#ffd23f"/><path d="M144 104 L128 128 L146 120Z M176 104 L192 128 L174 120Z" fill="#22183d"/><path d="M160 30 C182 54 182 100 176 122 L144 122 C138 100 138 54 160 30Z" fill="#fff"/><circle cx="160" cy="76" r="10" fill="${c}" stroke="#22183d" stroke-width="4"/></g></svg>`,
+c=>`<svg viewBox="0 0 320 180"><style>.ri{animation:rise 2.2s cubic-bezier(.2,.8,.3,1) both}.ry{transform-box:fill-box;transform-origin:center;animation:spin 14s linear infinite}@keyframes rise{from{transform:translateY(70px)}}@keyframes spin{to{transform:rotate(360deg)}}</style><g transform="translate(160 105)"><g class="ri"><g class="ry">${Array.from({length:12},(_,i)=>`<rect x="-3" y="-70" width="6" height="22" rx="3" fill="#ffd23f" transform="rotate(${i*30})"/>`).join('')}</g><circle r="38" fill="#ffd23f"/></g></g><path d="M0 140 Q80 110 160 140 T320 135 V180 H0Z" fill="#fff" opacity=".9"/><path d="M0 160 Q100 135 200 158 T320 150 V180 H0Z" fill="#22183d" opacity=".25"/></svg>`,
+c=>`<svg viewBox="0 0 320 180"><style>.sm{stroke-dasharray:120;stroke-dashoffset:120;animation:gr 1.6s ease-out forwards}.lf{transform-box:fill-box;animation:lf .6s cubic-bezier(.3,1.6,.5,1) both}.l1{transform-origin:right bottom;animation-delay:.9s}.l2{transform-origin:left bottom;animation-delay:1.2s}.l3{transform-origin:center bottom;animation-delay:1.5s}.sp{animation:tw 1.4s ease-in-out infinite}@keyframes gr{to{stroke-dashoffset:0}}@keyframes lf{from{transform:scale(0)}}@keyframes tw{50%{opacity:.2;transform:scale(.6)}}</style><path class="sm" d="M160 150 C160 120 150 100 160 60" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/><path class="lf l1" d="M157 110 C130 112 118 94 122 84 C140 84 156 96 157 110Z" fill="#fff"/><path class="lf l2" d="M160 92 C186 92 198 74 194 64 C176 64 162 78 160 92Z" fill="#fff"/><circle class="lf l3" cx="160" cy="56" r="12" fill="#ffd23f"/><path d="M122 140 H198 L188 176 H132Z" fill="#22183d"/>${[[95,60],[225,50],[240,110],[85,115]].map(([x,y],i)=>`<path class="sp" style="animation-delay:${i*.35}s;transform-origin:${x}px ${y}px" d="M${x} ${y-9}L${x+3} ${y-3}L${x+9} ${y}L${x+3} ${y+3}L${x} ${y+9}L${x-3} ${y+3}L${x-9} ${y}L${x-3} ${y-3}Z" fill="#fff"/>`).join('')}</svg>`,
+c=>`<svg viewBox="0 0 320 180"><style>.fg{transform-box:fill-box;transform-origin:left center;animation:wave 1s ease-in-out infinite alternate}.cl{animation:drift 9s linear infinite}@keyframes wave{to{transform:skewY(-12deg) scaleX(.9)}}@keyframes drift{from{transform:translateX(-80px)}to{transform:translateX(360px)}}</style><g class="cl" opacity=".85"><ellipse cx="0" cy="40" rx="30" ry="12" fill="#fff"/><ellipse cx="18" cy="32" rx="18" ry="12" fill="#fff"/></g><path d="M20 180 L130 60 L170 105 L205 75 L310 180Z" fill="#22183d" opacity=".35"/><path d="M60 180 L160 50 L260 180Z" fill="#fff"/><path d="M160 50 L140 76 L152 72 L160 82 L170 72 L181 77Z" fill="#22183d" opacity=".15"/><line x1="160" y1="50" x2="160" y2="12" stroke="#22183d" stroke-width="4"/><path class="fg" d="M162 12 H196 L188 22 L196 32 H162Z" fill="#ffd23f"/></svg>`,
+c=>`<svg viewBox="0 0 320 180"><style>.tw{transform-box:fill-box;transform-origin:center;animation:tw2 1.8s ease-in-out infinite}.sh{animation:shoot 3.2s ease-in infinite}@keyframes tw2{50%{transform:scale(.4);opacity:.3}}@keyframes shoot{0%{transform:translate(0,0);opacity:0}10%{opacity:1}40%,100%{transform:translate(-260px,130px);opacity:0}}</style><rect width="320" height="180" fill="#22183d" opacity=".45"/><circle cx="250" cy="60" r="30" fill="#fff"/><circle cx="264" cy="50" r="28" fill="${c}" opacity="1"/><circle cx="264" cy="50" r="28" fill="#22183d" opacity=".45"/>${[[40,30],[90,70],[140,25],[190,90],[60,130],[120,150],[210,140],[290,120],[170,55]].map(([x,y],i)=>`<path class="tw" style="animation-delay:${i*.25}s" d="M${x} ${y-7}L${x+2} ${y-2}L${x+7} ${y}L${x+2} ${y+2}L${x} ${y+7}L${x-2} ${y+2}L${x-7} ${y}L${x-2} ${y-2}Z" fill="#ffd23f"/>`).join('')}<g class="sh"><line x1="300" y1="10" x2="340" y2="-10" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="300" cy="10" r="4" fill="#fff"/></g></svg>`,
+c=>`<svg viewBox="0 0 320 180"><style>.bl{animation:fly 3s ease-in-out infinite}.cl2{animation:drift2 12s linear infinite}@keyframes fly{50%{transform:translate(8px,-14px) rotate(2deg)}}@keyframes drift2{from{transform:translateX(340px)}to{transform:translateX(-120px)}}</style><g class="cl2"><ellipse cx="0" cy="130" rx="40" ry="14" fill="#fff" opacity=".8"/><ellipse cx="22" cy="120" rx="22" ry="14" fill="#fff" opacity=".8"/></g><g class="cl2" style="animation-delay:-6s"><ellipse cx="0" cy="45" rx="30" ry="10" fill="#fff" opacity=".6"/></g><g class="bl"><path d="M160 112 Q150 140 165 170" stroke="#fff" stroke-width="2" fill="none"/><ellipse cx="160" cy="70" rx="34" ry="42" fill="#fff"/><path d="M160 28 C146 50 146 90 160 112 C174 90 174 50 160 28Z" fill="#ffd23f"/><path d="M154 112 H166 L162 120 H158Z" fill="#22183d"/></g></svg>`];
+
+/* setup */
+const nm=$('nm'),gm=$('gm'),gf=$('gf'),go=$('go');
+const chk=()=>{go.disabled=!(nm.value.trim()&&S.gt)};
+nm.addEventListener('input',chk);
+[gm,gf].forEach(b=>b.addEventListener('click',()=>{S.gt=b===gm?'m':'f';gm.setAttribute('aria-pressed',S.gt==='m');gf.setAttribute('aria-pressed',S.gt==='f');chk()}));
+go.addEventListener('click',()=>{S.name=nm.value.trim().slice(0,20);S.g=S.gt;delete S.gt;save();startMood()});
+
+/* mood */
+function dayCount(){const n=S.days.length;return n?`يومك رقم ${n} مع البطاقات`:''}
+function startMood(){
+  const t=today();if(!S.days.includes(t)){S.days.push(t);save()}
+  $('dayc').textContent=dayCount();
+  const h=new Date().getHours();
+  $('hi').textContent=(h<12?'صباح الخير يا ':'مساء الخير يا ')+S.name;
+  $('ask').textContent='مربّيتك منى تهتمّ بك وتريد أن تطمئن عليك. '+g('كيف {تشعر|تشعرين} اليوم؟ {اختر|اختاري} بصدق، فبطاقتك تُختار على حسب شعورك.');
+  $('moods').innerHTML=M.map((m,i)=>`<button class="md" data-i="${i}" style="--c:${m.c}"><span class="e">${m.e}</span>${g(m.l)}</button>`).join('');
+  show('s-mood');
+}
+$('moods').addEventListener('click',e=>{const b=e.target.closest('.md');if(b)gift(+b.dataset.i)});
+
+function pick(mi){
+  const ids=[...Array(N).keys()];
+  if(me>=0){
+    /* each student walks the cards in an order of their own, so classmates rarely meet the same card on the same day */
+    const rot=(a,k)=>a.slice(k%a.length).concat(a.slice(0,k%a.length));
+    const mp=rot(ids.filter(i=>C[i][0]===mi),me*5);
+    let f=mp.find(i=>!S.seen[i]);
+    if(f===undefined)f=rot(ids,me*7).find(i=>!S.seen[i]);
+    if(f!==undefined)return f;
+  }
+  let pool=ids.filter(i=>C[i][0]===mi&&!S.seen[i]);
+  if(!pool.length)pool=ids.filter(i=>!S.seen[i]);
+  if(!pool.length)pool=ids.filter(i=>C[i][0]===mi&&i!==S.last);
+  return pool[Math.floor(Math.random()*pool.length)];
+}
+
+/* gift */
+function gift(mi){
+  const id=pick(mi),isNew=!S.seen[id];
+  S.seen[id]=S.seen[id]||today();S.last=id;save();
+  cur={id,isNew};
+  document.documentElement.style.setProperty('--mc',M[C[id][0]].c);
+  $('gtitle').textContent=g('بطاقتك جاهزة يا ')+S.name+'!';
+  $('gsub').textContent=g('{اضغط|اضغطي} على الهدية {لتفتحها|لتفتحيها}');
+  $('box').classList.remove('open');
+  show('s-gift');
+}
+$('box').addEventListener('click',()=>{
+  const b=$('box');if(b.classList.contains('open'))return;
+  b.classList.add('open');
+  const cols=['#ff5a36','#ffd23f','#13a89e','#3d8bfd','#7c6cf0','#ff8fb1'];
+  for(let i=0;i<34;i++){const s=document.createElement('span');s.className='cf';const a=Math.random()*Math.PI*2,d=120+Math.random()*220;
+    s.style.cssText=`background:${cols[i%6]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d-60}px;--r:${Math.random()*720}deg`;
+    document.body.appendChild(s);setTimeout(()=>s.remove(),1400)}
+  setTimeout(()=>renderCard(cur.id,cur.isNew),650);
+});
+
+/* card */
+function renderCard(id,isNew){
+  const [mi,q,ch]=C[id],m=M[mi];
+  document.documentElement.style.setProperty('--mc',m.c);
+  const got=Object.keys(S.seen).length;
+  $('card').innerHTML=`<div class="scene">${SC[id%SC.length](m.c)}</div>
+  <div class="cbody">
+    <div class="cmeta"><span>بطاقة رقم ${id+1} من ${N}</span>${isNew?`<span class="new">جديدة في ألبومك! (${got}/${N})</span>`:''}</div>
+    <p class="for">إلى ${esc(S.name)}،</p>
+    <p class="quote">${g(q)}</p>
+    <div class="ch"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="var(--mc)"/><path d="M12 21 L18 27 L29 14" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>تحدّي اليوم</b>${g(ch)}</div></div>
+    <p class="sign">${g('مع محبة مربّيتك، منى مصطفى · الثامن ج')}</p>
+  </div>`;
+  $('card').style.animation='none';void $('card').offsetWidth;$('card').style.animation='';
+  $('dayc2').textContent=dayCount();
+  show('s-card');
+}
+
+/* album */
+function album(){
+  const got=Object.keys(S.seen).length;
+  $('cnt').textContent=`${got} / ${N}`;
+  $('bar').style.width=(got/N*100)+'%';
+  $('dayc3').textContent=dayCount();
+  $('fin').innerHTML=got>=N?`<div class="done">${g('مبروك! {أكملتَ|أكملتِ} الألبوم كاملًا. أنت{|ِ} نجم{|ة} هذا الصف!')}</div>`:'';
+  $('grid').innerHTML=C.map((c,i)=>S.seen[i]?`<button class="t got" data-i="${i}" style="--c:${M[c[0]].c}" aria-label="بطاقة ${i+1}">${i+1}</button>`:`<span class="t" aria-label="بطاقة لم تُفتح بعد">؟</span>`).join('');
+  $('leg').innerHTML=M.map(m=>`<span style="--c:${m.c}">${g(m.l)}</span>`).join('');
+  $('back').style.display=cur?'':'none';
+  show('s-album');
+}
+$('grid').addEventListener('click',e=>{const b=e.target.closest('.got');if(b){cur={id:+b.dataset.i,isNew:false};renderCard(cur.id,false)}});
+$('toAlb1').addEventListener('click',album);$('toAlb2').addEventListener('click',album);
+$('back').addEventListener('click',()=>cur?renderCard(cur.id,false):startMood());
+if(me>=0)$('reset').style.display='none';
+$('reset').addEventListener('click',()=>{delete S.name;delete S.g;save();nm.value='';gm.setAttribute('aria-pressed',false);gf.setAttribute('aria-pressed',false);chk();show('s-setup')});
+
+{const sk=$('sky');for(let i=0;i<26;i++){const p=document.createElement('i');p.className='p '+(i%2?'sn':'pt');p.style.cssText=`left:${Math.random()*100}%;--dx:${(Math.random()*80-40)}px;animation-duration:${7+Math.random()*7}s;animation-delay:-${Math.random()*14}s;opacity:${.6+Math.random()*.4}`;sk.appendChild(p)}}
+if(S.name&&S.g)startMood();else show('s-setup');
+}
+</script>
+</body>
+</html>
