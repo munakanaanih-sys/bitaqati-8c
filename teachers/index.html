@@ -234,6 +234,11 @@ const P=[
  {bpm:380,tick(i){if(Math.random()<.55){const sc=[84,86,88,91,93,96,98];bell(N(sc[Math.floor(Math.random()*sc.length)]),0,2.2,.035)}if(i%16===0)pad([N(60),N(67),N(72)],0,6,.012)}},
  {bpm:240,tick(i){const ch=[[50,57,62,65,69],[46,53,58,62,65],[53,60,65,69,72],[48,55,60,64,67]][Math.floor(i/16)%4],k=i%16,o=k<8?k%5:4-(k%5);pluck(N(ch[o]+12),0,1.4,.07);if(k===0)pluck(N(ch[0]),0,2.5,.08)}},
  {bpm:900,tick(i){const m=[74,77,79,81,79,77,74,72,74,77,81,84,81,79,77,74];const len=[2,1,1,2,1,1,2,2,2,1,1,2,1,1,2,2][i%16];flute(N(m[i%16]),0,len*.85,.05);if(i%8===0)pad([N(50),N(57)],0,7,.02)}}];
+P.push({bpm:300,tick(i){const mel=[76,76,79,0,81,79,76,0,74,74,77,0,79,77,74,0,72,76,79,84,83,79,76,0,77,81,79,77,76,74,72,0];const bass=[48,55,52,55,50,57,53,57,48,55,52,55,53,55,48,0];
+  noise(0,.09,i%2?.12:.22,7500);if(i%4===2)noise(.02,.12,.18,6000);
+  const n=mel[i%32];if(n){bell(N(n),0,1.4,.07);keys(N(n),0,.9,.035)}
+  if(i%2===0){const b=bass[(i/2)%16];if(b)pluck(N(b),0,.9,.09)}
+  if(i%16===0)pad([N(60),N(64),N(67)],0,4.6,.01)}});
 const stop=()=>{clearInterval(timer);timer=null};
 const play=k=>{if(!on||!A())return;if(timer&&style===k)return;stop();style=k;step=0;const p=P[k];p.tick(step++);timer=setInterval(()=>p.tick(step++),p.bpm)};
 return{
@@ -281,7 +286,8 @@ function renderCard(id,isNew){
   <div style="--sd:${(wd+words.length*.07+.2).toFixed(2)}s">${SEAL}</div>
   <div class="sig"><b>لجنة المعلمين</b>عطلة شتوية سعيدة، وكل عام وأنتم بخير<br>شتاء <span dir="ltr">2026–2027</span></div></div>`;
   cd.style.animation='none';void cd.offsetWidth;cd.style.animation='';
-  Snd.music(c);
+  let first=false;try{first=!localStorage.getItem('bt_first_open');localStorage.setItem('bt_first_open','1')}catch(e){}
+  Snd.music(isNew&&first?5:c);
   setTimeout(()=>Snd.seal(),(wd+words.length*.07+.25)*1000);
   $('cnt1').innerHTML=(isNew?'<span class="new">جديدة! </span>':'')+count();
   show('s-card');
