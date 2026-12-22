@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بطاقة تميّز</title>
+<meta name="claude:search" content="بطاقة تهنئة تفاعلية لطالب باسمه: واجهة ملوّنة بميدالية أو تاج، وعند لمسها تنفتح على مشهد متحرك لصعود سلّم النجاح أو الوقوف على القمة مع جمهور يصفّق وقصاصات ملونة وصوت احتفالي. ألوان أحمر وأزرق وذهبي مع بريق.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--red:#D7263D;--blue:#1E4FBF;--navy:#0F1E4A;--gold:#F5B700;--gold2:#FFE27A}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{font-family:Cairo,sans-serif;background:radial-gradient(circle at 50% 20%,#2a4fc4,#0F1E4A 70%);color:#fff;overflow-x:clip;display:flex;align-items:center;justify-content:center;min-height:100vh}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{width:min(420px,100vw);padding:14px;perspective:1400px}
+.card{position:relative;width:100%;aspect-ratio:9/15;max-height:94vh;margin:auto}
+.face{position:absolute;inset:0;border-radius:26px;overflow:hidden;backface-visibility:hidden;transition:transform 1s cubic-bezier(.6,.05,.3,1)}
+.cover{cursor:pointer;background:linear-gradient(155deg,var(--red) 0%,#a3122a 38%,var(--blue) 72%,var(--navy));
+  box-shadow:0 0 0 4px var(--gold),0 0 0 8px #fff3,0 20px 60px #0008;display:flex;flex-direction:column;align-items:center;text-align:center;padding:26px 22px}
+.cover::before{content:"";position:absolute;inset:0;background:conic-gradient(from 0deg,transparent 0 8%,#fff2 9%,transparent 11% 20%,#fff1 21%,transparent 23% 33%,#fff2 34%,transparent 36% 50%,#fff1 51%,transparent 53% 66%,#fff2 67%,transparent 69% 85%,#fff1 86%,transparent 88%);animation:spin 30s linear infinite;transform-origin:50% 40%;scale:2}
+@keyframes spin{to{rotate:360deg}}
+.inside{transform:rotateY(180deg);background:linear-gradient(180deg,#0F1E4A,#1E4FBF 55%,#5A8BEB);box-shadow:0 0 0 4px var(--gold),0 20px 60px #0008;display:flex;flex-direction:column}
+.card.open .cover{transform:rotateY(-180deg)}
+.card.open .inside{transform:rotateY(0)}
+.hello{position:relative;font-size:15px;font-weight:800;color:var(--gold2);margin:4px 0 0}
+.badge{position:relative;width:62%;margin:14px auto 6px;filter:drop-shadow(0 8px 18px #0007)}
+.badge svg{width:100%;display:block;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-2deg)}}
+.name{position:relative;font-size:clamp(40px,12vw,56px);font-weight:900;line-height:1.05;margin:4px 0;
+  background:linear-gradient(90deg,#fff,var(--gold2),#fff,var(--gold2));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite;text-shadow:none}
+@keyframes shine{to{background-position:300% 0}}
+.msg{position:relative;font-size:17px;font-weight:700;line-height:1.6;margin:6px 4px 0}
+.tap{position:relative;margin-top:22px;background:var(--gold);color:var(--navy);font-weight:900;font-size:18px;border:0;border-radius:40px;padding:12px 26px;
+  box-shadow:0 0 0 0 #F5B70099;animation:pulse 1.6s infinite;font-family:inherit;cursor:pointer;min-height:44px}
+@keyframes pulse{70%{box-shadow:0 0 0 18px #F5B70000}}
+.from{position:relative;font-size:13px;opacity:.9;margin-top:auto}
+.spark{position:absolute;color:var(--gold2);animation:tw 2s ease-in-out infinite;font-size:14px}
+@keyframes tw{50%{opacity:.15;transform:scale(.5)}}
+.scene{position:relative;flex:1}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.rank{position:absolute;top:12px;left:12px;width:74px;height:74px;perspective:300px;z-index:3}
+.rank div{width:100%;height:100%;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;
+  background:radial-gradient(circle at 35% 30%,#fff6c2,var(--gold) 55%,#b98500);color:var(--navy);animation:flip 3s linear infinite, glow 1.5s ease-in-out infinite alternate;border:3px solid #fff}
+.rank small{font-size:10px;font-weight:800}.rank .near b{font-size:28px;color:#D7263D}.rank .near small{font-size:9px}.rank b{font-size:30px;font-weight:900}
+@keyframes flip{to{transform:rotateY(360deg)}}
+@keyframes glow{from{box-shadow:0 0 10px 2px #FFE27A}to{box-shadow:0 0 28px 10px #FFE27Acc}}
+.text{background:#fffffff2;color:var(--navy);margin:0 12px 12px;border-radius:18px;padding:12px 16px;text-align:center;border:3px solid var(--gold);position:relative;z-index:3}
+.text h2{margin:0;font-size:22px;font-weight:900;color:var(--red);line-height:1.3}
+.text p{margin:6px 0 0;font-size:16px;font-weight:700;line-height:1.6}
+.pledge{display:inline-block;margin-top:8px;background:linear-gradient(90deg,var(--red),var(--blue));color:#fff;border-radius:12px;padding:6px 12px;font-weight:900;font-size:16px}
+.again{position:absolute;top:14px;right:14px;z-index:4;background:#0F1E4Acc;color:#fff;border:1px solid #FFE27A;border-radius:20px;padding:6px 12px;font-family:inherit;font-weight:700;font-size:13px;cursor:pointer;min-height:36px}
+canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.none{text-align:center;padding:30px;font-size:20px;font-weight:800;line-height:1.7}
+.clap{animation:clap .35s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes clap{to{transform:rotate(-14deg) translateY(-2px)}}
+.clap.b{animation-delay:.17s}
+.climber{animation:climb 2.4s ease-out forwards}
+@keyframes climb{from{transform:translate(-80px,52px)}to{transform:translate(0,0)}}
+.hop{transform-box:fill-box;transform-origin:50% 100%;animation:hop .45s ease-in-out 2.4s 6 alternate}
+@keyframes hop{to{transform:translateY(-14px) scale(1.04)}}
+.burst{opacity:0;transform-box:fill-box;transform-origin:center;animation:burst 1.2s ease-out 2.4s 3}
+@keyframes burst{0%{opacity:0;transform:scale(.3)}30%{opacity:1}100%{opacity:0;transform:scale(1.3)}}
+.hero{animation:jump .7s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes jump{to{transform:translateY(-8px)}}
+.fw{transform-box:fill-box;transform-origin:center;animation:boom 1.8s ease-out infinite}
+@keyframes boom{0%{transform:scale(.1);opacity:1}80%{opacity:1}100%{transform:scale(1.2);opacity:0}}
+.photo{position:absolute;inset:0;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;animation:kb 9s ease-out forwards;transform-origin:72% 20%}
+@keyframes kb{from{transform:scale(1.18) translateY(6%)}to{transform:scale(1) translateY(0)}}
+.halo{position:absolute;right:4%;top:4%;width:44%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#FFF6C8cc,#FFE27A55 40%,transparent 70%);mix-blend-mode:screen;animation:halo 1.8s ease-in-out infinite alternate}
+@keyframes halo{from{opacity:.35;transform:scale(.9)}to{opacity:.95;transform:scale(1.1)}}
+.photo.top img{object-position:50% 30%;transform-origin:50% 25%;animation-name:kbt}
+@keyframes kbt{from{transform:scale(1.25)}to{transform:scale(1)}}
+.photo.top .halo{right:auto;left:30%;top:0;width:40%}
+.sparks i{position:absolute;font-style:normal;color:#fff;font-size:16px;text-shadow:0 0 8px #FFE27A,0 0 14px #FFE27A;animation:tw 1.6s ease-in-out infinite}
+.orbit{animation:spin 6s linear infinite}
+.drop{animation:drop 3.5s linear infinite}
+@keyframes drop{to{transform:translateY(360px) rotate(240deg)}}
+.rays{animation:spin 40s linear infinite}
+.twk{animation:tw 1.6s ease-in-out infinite}
+.sweep{transform-box:fill-box;transform-origin:50% 0;animation:sweep 4s ease-in-out infinite alternate}.sweep.b{animation-delay:-2s}
+@keyframes sweep{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+.flag{transform-box:fill-box;transform-origin:0 50%;animation:wave 1s ease-in-out infinite alternate}
+@keyframes wave{to{transform:skewY(8deg) scaleX(.9)}}
+</style>
+<div class="wrap"><div class="card" id="card"></div></div>
+
+<script>
+{
+const S = {
+  "rama-q7k2":   {n:"راما",          f:1, r:1,  top:1},
+  "mohammad-x4p9":{n:"محمد",          f:0, r:2,  top:1},
+  "layan-m3t8":  {n:"ليان",          f:1, r:3,  top:1},
+  "othman-b6w1": {n:"عثمان",         f:0, r:4,  top:1},
+  "mustafa-h2z5":{n:"مصطفى باسل",    f:0, r:5,  top:1},
+  "rusul-d9c4":  {n:"رسل",           f:1, r:6,  top:1},
+  "adam-k5r7":   {n:"آدم",           f:0, r:7,  top:0, x:"تألّقك في الرياضيات والأحياء والتاريخ"},
+  "sara-p8n3":   {n:"سارة",          f:1, r:8,  top:0, x:"تألّقكِ في الفيزياء والجغرافيا"},
+  "hasan-t1v6":  {n:"حسن",           f:0, r:8,  top:0, x:"تألّقك في التاريخ والفيزياء واللغة العربية"},
+  "taya-w7g2":   {n:"تيا",           f:1, r:10, top:0, x:"تألّقكِ في التاريخ والجغرافيا والفيزياء"},
+  "mahdi-j4s8":  {n:"مهدي",          f:0, r:11, top:0, x:"تألّقك في الكيمياء والأحياء والجغرافيا"},
+  "rimas-e3y9":  {n:"ريماس",         f:1, r:12, top:0, h:1, x:"تألّقكِ في التاريخ والجغرافيا والحاسوب"},
+  "bashar-u6a5": {n:"بشار",          f:0, r:13, top:0, x:"تألّقك في الجغرافيا والتاريخ واللغة الإنجليزية"}
+};
+const card = document.getElementById('card');
+const key = location.hash.slice(1);
+const s = S[key];
+const g = (m,f)=>s.f?f:m;
+
+const MEDAL = `<svg viewBox="0 0 200 220"><path d="M62 0h30l18 70H80z" fill="#D7263D"/><path d="M138 0h-30L90 70h30z" fill="#1E4FBF"/>
+<circle cx="100" cy="135" r="72" fill="#b98500"/><circle cx="100" cy="135" r="64" fill="url(#mg)"/><circle cx="100" cy="135" r="48" fill="none" stroke="#fff8" stroke-width="3"/>
+<path d="M100 98l11 23 25 3-18 17 5 25-23-12-23 12 5-25-18-17 25-3z" fill="#fff"/>
+<defs><radialGradient id="mg" cx=".35" cy=".3"><stop offset="0" stop-color="#FFF6C2"/><stop offset=".6" stop-color="#F5B700"/><stop offset="1" stop-color="#C99400"/></radialGradient></defs></svg>`;
+const CROWN = `<svg viewBox="0 0 220 180"><defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6C2"/><stop offset=".5" stop-color="#F5B700"/><stop offset="1" stop-color="#C99400"/></linearGradient></defs>
+<path d="M20 60l45 40 45-80 45 80 45-40-18 100H38z" fill="url(#cg)" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+<rect x="34" y="150" width="152" height="22" rx="6" fill="url(#cg)" stroke="#fff" stroke-width="4"/>
+<circle cx="110" cy="20" r="11" fill="#D7263D" stroke="#fff" stroke-width="3"/><circle cx="20" cy="58" r="10" fill="#1E4FBF" stroke="#fff" stroke-width="3"/><circle cx="200" cy="58" r="10" fill="#1E4FBF" stroke="#fff" stroke-width="3"/>
+<circle cx="110" cy="161" r="7" fill="#D7263D"/><circle cx="70" cy="161" r="6" fill="#1E4FBF"/><circle cx="150" cy="161" r="6" fill="#1E4FBF"/></svg>`;
+
+const DEFS = `<defs>
+<radialGradient id="skin" cx=".4" cy=".35"><stop offset="0" stop-color="#FFE0C4"/><stop offset="1" stop-color="#EFB98F"/></radialGradient>
+<linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B4C9B"/><stop offset="1" stop-color="#14275E"/></linearGradient>
+<linearGradient id="blouse" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE3FF"/><stop offset="1" stop-color="#86C3F2"/></linearGradient>
+<linearGradient id="skirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F3F8F"/><stop offset="1" stop-color="#1A2560"/></linearGradient>
+<linearGradient id="hijab" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8FB1"/><stop offset="1" stop-color="#D63E78"/></linearGradient>
+<linearGradient id="hairB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6B3A1F"/><stop offset="1" stop-color="#3E1F0E"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1A8"/><stop offset=".45" stop-color="#F5B700"/><stop offset="1" stop-color="#B98200"/></linearGradient>
+<linearGradient id="stepTop" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFF6CF"/><stop offset="1" stop-color="#FFE07A"/></linearGradient>
+<linearGradient id="skyC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1440"/><stop offset=".55" stop-color="#3B2E8C"/><stop offset=".85" stop-color="#C2477A"/><stop offset="1" stop-color="#F59B5A"/></linearGradient>
+<linearGradient id="skyT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A0F35"/><stop offset=".6" stop-color="#1E3FA8"/><stop offset="1" stop-color="#6A4FD0"/></linearGradient>
+<radialGradient id="sun" cx=".5" cy=".5"><stop offset="0" stop-color="#FFF7D0"/><stop offset=".35" stop-color="#FFD45E" stop-opacity=".8"/><stop offset="1" stop-color="#FF8A3D" stop-opacity="0"/></radialGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6C8" stop-opacity=".75"/><stop offset="1" stop-color="#FFF6C8" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>`;
+
+/* ---------- face ---------- */
+function face(girl){
+  const lash = girl ? `<path d="M-10.5 -121.5 l-2.5 -2 M-9.8 -123 l-1.6 -2.6 M10.5 -121.5 l2.5 -2 M9.8 -123 l1.6 -2.6" stroke="#2A1A10" stroke-width="1.1" stroke-linecap="round"/>` : '';
+  const brow = girl
+    ? `<path d="M-11 -127 Q-7 -130 -3 -128" stroke="#4A2614" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M11 -127 Q7 -130 3 -128" stroke="#4A2614" stroke-width="1.4" fill="none" stroke-linecap="round"/>`
+    : `<path d="M-11.5 -127 Q-7 -130.5 -2.5 -128.5" stroke="#2A1A10" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M11.5 -127 Q7 -130.5 2.5 -128.5" stroke="#2A1A10" stroke-width="2" fill="none" stroke-linecap="round"/>`;
+  return `<ellipse cx="-17" cy="-117" rx="3" ry="4.2" fill="#EFB98F"/><ellipse cx="17" cy="-117" rx="3" ry="4.2" fill="#EFB98F"/>
+  <ellipse cx="0" cy="-118" rx="17" ry="18" fill="url(#skin)"/>
+  <ellipse cx="-6.8" cy="-119" rx="3.6" ry="4.4" fill="#fff"/><ellipse cx="6.8" cy="-119" rx="3.6" ry="4.4" fill="#fff"/>
+  <circle cx="-6.4" cy="-118.4" r="2.7" fill="#3B2314"/><circle cx="7.2" cy="-118.4" r="2.7" fill="#3B2314"/>
+  <circle cx="-5.6" cy="-119.6" r="1" fill="#fff"/><circle cx="8" cy="-119.6" r="1" fill="#fff"/>${lash}${brow}
+  <ellipse cx="-11" cy="-111" rx="3.6" ry="2.2" fill="#FF8FA3" opacity=".55"/><ellipse cx="11" cy="-111" rx="3.6" ry="2.2" fill="#FF8FA3" opacity=".55"/>
+  <path d="M0 -115 q1.5 2.5 0 3.5" stroke="#D99A72" stroke-width="1.2" fill="none"/>
+  <path d="M-6 -108 Q0 -101 6 -108 Q0 -105.5 -6 -108Z" fill="#B8323F"/><path d="M-4.5 -107.4 Q0 -105.8 4.5 -107.4 L4 -106.6 Q0 -105.4 -4 -106.6Z" fill="#fff"/>`;
+}
+
+/* ---------- characters (feet at y=0, head at ~ -118) ---------- */
+function arm(x1,y1,x2,y2,col){
+  return `<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${col}" stroke-width="10" stroke-linecap="round"/><circle cx="${x2}" cy="${y2}" r="5.2" fill="url(#skin)"/>`;
+}
+function boy(pose, prop){
+  const up = pose==='top';
+  const armsBack = up ? arm(-16,-88,-34,-136,'url(#navy)') : arm(-16,-88,-26,-58,'#203C80');
+  const armsFront = up ? arm(16,-88,34,-136,'url(#navy)') : arm(16,-88,34,-130,'url(#navy)');
+  const legs = up
+    ? `<path d="M-11 -48 L-10 -6 H-1 L-1 -48Z M11 -48 L10 -6 H1 L1 -48Z" fill="#2E3440"/>`
+    : `<path d="M-11 -48 L-12 -6 H-3 L-1 -48Z" fill="#2E3440"/><path d="M1 -48 L12 -26 L10 -12 L18 -10 L20 -28 L11 -48Z" fill="#2E3440"/>`;
+  const shoes = up
+    ? `<ellipse cx="-6" cy="-3" rx="8" ry="4" fill="#151515"/><ellipse cx="6" cy="-3" rx="8" ry="4" fill="#151515"/>`
+    : `<ellipse cx="-8" cy="-3" rx="8" ry="4" fill="#151515"/><ellipse cx="19" cy="-8" rx="8" ry="4" fill="#151515"/>`;
+  return `<g>${legs}${shoes}${armsBack}
+  <rect x="-4.5" y="-103" width="9" height="10" fill="#EFB98F"/>
+  <path d="M-19 -91 Q-21 -64 -17 -44 H17 Q21 -64 19 -91 Q0 -99 -19 -91Z" fill="url(#navy)"/>
+  <path d="M-8 -95 L0 -74 L8 -95Z" fill="#fff"/><path d="M-2.6 -90 H2.6 L3.6 -72 L0 -67 L-3.6 -72Z" fill="#D7263D"/><path d="M-2.6 -90 H2.6 L2 -86 H-2Z" fill="#9C1528"/>
+  <path d="M-8 -95 L-2 -76 L-9 -80Z M8 -95 L2 -76 L9 -80Z" fill="#1A3375"/>
+  <circle cx="-4" cy="-56" r="1.6" fill="#F5B700"/><circle cx="4" cy="-56" r="1.6" fill="#F5B700"/>
+  <path d="M10 -84 h6 v3 h-6z" fill="#F5B700"/><path d="M-15 -50 H15" stroke="#0E1D4A" stroke-width="2"/>
+  ${armsFront}${face(false)}
+  <path d="M-18 -120 Q-21 -142 -2 -141 Q19 -141 18.5 -121 Q16 -131 8 -132 Q2 -128 -6 -131 Q-13 -131 -15 -124 Z" fill="#24160D"/>
+  <path d="M-4 -139 Q6 -140 13 -134" stroke="#5A3A24" stroke-width="2" fill="none" stroke-linecap="round"/>${prop||''}</g>`;
+}
+function girl(pose, prop, hj){
+  const up = pose==='top';
+  const armsBack = up ? arm(-15,-88,-33,-136,'url(#blouse)') : arm(-15,-88,-25,-58,'#9FD0F5');
+  const armsFront = up ? arm(15,-88,33,-136,'url(#blouse)') : arm(15,-88,33,-130,'url(#blouse)');
+  const shoes = up
+    ? `<ellipse cx="-6" cy="-3" rx="7" ry="3.6" fill="#B8323F"/><ellipse cx="6" cy="-3" rx="7" ry="3.6" fill="#B8323F"/>`
+    : `<ellipse cx="-8" cy="-3" rx="7" ry="3.6" fill="#B8323F"/><ellipse cx="17" cy="-9" rx="7" ry="3.6" fill="#B8323F"/>`;
+  const skirt = up
+    ? `<path d="M-15 -54 H15 L24 -6 H-24Z" fill="url(#skirt)"/><path d="M-6 -54 L-10 -6 M6 -54 L10 -6" stroke="#121A48" stroke-width="1.2"/>`
+    : `<path d="M-15 -54 H15 L22 -12 L12 -9 L-24 -6Z" fill="url(#skirt)"/><path d="M-6 -54 L-10 -7 M6 -54 L8 -10" stroke="#121A48" stroke-width="1.2"/>`;
+  return `<g>
+  ${hj?`<path d="M-24 -124 Q-26 -86 -20 -84 Q0 -78 20 -84 Q26 -86 24 -124Z" fill="url(#hijab)"/>`:`<path d="M-21 -122 Q-27 -96 -21 -76 Q-10 -70 0 -74 Q10 -70 21 -76 Q27 -96 21 -122Z" fill="url(#hairB)"/>`}
+  ${shoes}${skirt}${armsBack}
+  <rect x="-4.5" y="-103" width="9" height="10" fill="#EFB98F"/>
+  <path d="M-17 -91 Q-19 -70 -15 -52 H15 Q19 -70 17 -91 Q0 -98 -17 -91Z" fill="url(#blouse)"/>
+  <path d="M-9 -95 Q-6 -86 0 -90 Q6 -86 9 -95 Q0 -92 -9 -95Z" fill="#fff" stroke="#E3F1FB" stroke-width=".6"/>
+  <circle cx="0" cy="-87" r="2.4" fill="#D7263D"/><path d="M-15 -53 H15" stroke="#F5B700" stroke-width="2.2"/>
+  ${armsFront}${face(true)}
+  ${hj?`<path d="M-23 -112 Q-25 -146 0 -146 Q25 -146 23 -112 Q22 -98 14 -94 Q18 -112 16 -122 Q10 -134 0 -134 Q-10 -134 -16 -122 Q-18 -112 -14 -94 Q-22 -98 -23 -112Z" fill="url(#hijab)"/>
+  <path d="M-14 -94 Q0 -86 14 -94 L18 -88 Q0 -78 -18 -88Z" fill="url(#hijab)"/><path d="M-16 -124 Q0 -140 16 -124" stroke="#fff" stroke-width="1.6" fill="none" opacity=".6"/>
+  <circle cx="15" cy="-98" r="2.6" fill="#F5B700" stroke="#fff" stroke-width=".8"/>`:`<path d="M-19 -116 Q-20 -142 1 -141 Q21 -140 19 -116 Q16 -128 9 -130 Q6 -124 0 -126 Q-6 -122 -9 -129 Q-15 -126 -19 -116Z" fill="url(#hairB)"/>
+  <path d="M-3 -139 Q7 -139 13 -133" stroke="#9A5A34" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <g transform="translate(13,-136) rotate(18)"><path d="M0 0 L-9 -6 L-9 6Z M0 0 L9 -6 L9 6Z" fill="#D7263D" stroke="#fff" stroke-width=".8"/><circle r="2.6" fill="#FF5A6E"/></g>`}
+  ${prop||''}</g>`;
+}
+const TROPHY = `<g transform="translate(34,-150)" filter="url(#glow)"><path d="M-11 -16 H11 V-6 A11 11 0 0 1 -11 -6Z" fill="url(#gold)" stroke="#fff" stroke-width="1.2"/>
+<path d="M-11 -12 q-7 0 -6 6 q1 5 7 4 M11 -12 q7 0 6 6 q-1 5 -7 4" stroke="#F5B700" stroke-width="2" fill="none"/>
+<rect x="-2.5" y="5" width="5" height="6" fill="#F5B700"/><rect x="-8" y="11" width="16" height="5" rx="1.5" fill="url(#gold)"/><path d="M0 -12 l2 4 4.4.6 -3.2 3 .8 4.4 -4-2.1 -4 2.1 .8-4.4 -3.2-3 4.4-.6z" fill="#fff"/></g>`;
+
+/* ---------- crowd ---------- */
+function fan(x,y,s,i,dark){
+  const shirts=["#D7263D","#F5B700","#1E9BD7","#ffffff","#8E44AD","#27AE60","#FF7F50"];
+  const sh=shirts[i%shirts.length], skin=["#F6CBA3","#E8B08A","#D9996F"][i%3];
+  const hijab = i%4===1, girlHair = i%4===3;
+  let head = `<circle cx="0" cy="-34" r="9" fill="${skin}"/>`;
+  if(hijab) head = `<path d="M-11 -32 Q-12 -46 0 -46 Q12 -46 11 -32 Q12 -22 6 -20 H-6 Q-12 -22 -11 -32Z" fill="${["#E84A5F","#4A69BD","#F8B500","#6A89CC"][i%4]}"/><ellipse cx="0" cy="-33" rx="6.4" ry="7.4" fill="${skin}"/>`;
+  else if(girlHair) head = `<path d="M-10 -36 Q-11 -20 -8 -18 H8 Q11 -20 10 -36Z" fill="#4A2614"/>`+head+`<path d="M-9 -36 Q0 -48 9 -36 Q4 -40 -9 -36Z" fill="#4A2614"/>`;
+  else head += `<path d="M-9 -36 Q-8 -45 0 -44 Q8 -45 9 -36 Q4 -40 -9 -36Z" fill="${["#1B1B1B","#3E2415"][i%2]}"/>`;
+  const fc = `<circle cx="-3" cy="-34" r="1.2" fill="#222"/><circle cx="3" cy="-34" r="1.2" fill="#222"/><path d="M-3 -29.5 Q0 -26.5 3 -29.5" stroke="#8B2A2A" stroke-width="1.3" fill="#fff"/>`;
+  const a = i%2?'b':'';
+  return `<g transform="translate(${x},${y}) scale(${s})" ${dark?'opacity=".75"':''}>
+  <path d="M-15 0 Q-15 -24 0 -24 Q15 -24 15 0Z" fill="${sh}"/>
+  <g class="clap ${a}"><path d="M-11 -18 L-15 -46" stroke="${sh}" stroke-width="6" stroke-linecap="round"/><circle cx="-14" cy="-48" r="3.4" fill="${skin}"/></g>
+  <g class="clap ${a?'':'b'}"><path d="M11 -18 L15 -46" stroke="${sh}" stroke-width="6" stroke-linecap="round"/><circle cx="14" cy="-48" r="3.4" fill="${skin}"/></g>
+  ${head}${fc}</g>`;
+}
+function crowd(){
+  let h=`<path d="M0 300 Q90 286 180 292 T360 288 V330 H0Z" fill="#0B1230"/>`;
+  for(let i=0;i<7;i++) h+=fan(28+i*50,336,1.2,i,0);
+  h+=`<text x="40" y="262" font-size="16" fill="#FFE27A" class="tw">👏</text><text x="300" y="256" font-size="16" fill="#FFE27A" class="tw">👏</text>`;
+  return h;
+}
+function stars(n){let st='';for(let i=0;i<n;i++)st+=`<circle class="${i%5?'':'twk'}" cx="${(i*137)%360}" cy="${(i*71)%150}" r="${i%3?1:1.8}" fill="#fff" opacity="${.35+(i%4)/6}"/>`;return st;}
+
+/* ---------- scenes ---------- */
+function sceneClimb(girlP){
+  let steps='';
+  for(let i=0;i<7;i++){const x=22+i*40,y=262-i*26;
+    steps+=`<path d="M${x} ${y} h40 l8 -6 h-40z" fill="url(#stepTop)"/><rect x="${x}" y="${y}" width="40" height="${330-y}" fill="url(#gold)" stroke="#FFE9A0" stroke-width="1"/>
+    <path d="M${x} ${y} h40" stroke="#fff" stroke-width="2" filter="url(#glow)" opacity=".9"/>`;}
+  const trail=[[70,214],[108,190],[146,162],[184,140]].map(([x,y],i)=>`<text x="${x}" y="${y}" font-size="${10+i*2}" fill="#FFE27A" class="twk" style="animation-delay:${i*.25}s" filter="url(#glow)">✦</text>`).join('');
+  const who = girlP ? girl('climb','',s.h) : boy('climb');
+  return `<svg viewBox="0 0 360 330" preserveAspectRatio="xMidYMax meet">${DEFS}
+  <rect width="360" height="330" fill="url(#skyC)"/>${stars(30)}
+  <circle cx="318" cy="70" r="90" fill="url(#sun)"/>
+  <path d="M0 230 L60 170 L110 205 L170 150 L240 200 L300 140 L360 180 V330 H0Z" fill="#2A1F6B" opacity=".7"/>
+  <path d="M0 250 L80 205 L150 240 L230 200 L300 235 L360 215 V330 H0Z" fill="#1B1550" opacity=".85"/>
+  <g class="rays" style="transform-origin:322px 66px">${Array.from({length:12},(_,k)=>`<path d="M322 66 L${(322+Math.cos(k*Math.PI/6)*130).toFixed(0)} ${(66+Math.sin(k*Math.PI/6)*130).toFixed(0)} L${(322+Math.cos(k*Math.PI/6+.12)*130).toFixed(0)} ${(66+Math.sin(k*Math.PI/6+.12)*130).toFixed(0)}Z" fill="#FFF1A8" opacity=".12"/>`).join('')}</g>
+  ${steps}
+  <path d="M302 102 h58 v228 h-58z" fill="url(#gold)"/><path d="M302 102 h58" stroke="#fff" stroke-width="2.5" filter="url(#glow)"/>
+  <path d="M331 102 V30" stroke="#fff" stroke-width="3"/><path class="flag" d="M331 30 h28 l-7 10 7 10 h-28z" fill="#D7263D"/>
+  <g filter="url(#glow)"><circle cx="331" cy="82" r="17" fill="#fff"/><text x="331" y="89" text-anchor="middle" font-size="18" font-weight="900" fill="#D7263D" font-family="Cairo">90</text></g>
+  ${trail}
+  <g class="climber"><g transform="translate(244,130) scale(.78)"><g class="hop">${who}</g></g></g>
+  <g class="burst" filter="url(#glow)">${[[0,-150],[34,-128],[-34,-128],[44,-96],[-44,-96],[20,-160],[-20,-160]].map(([dx,dy],i)=>`<text x="${244+dx*.78}" y="${130+dy*.78}" font-size="${12+(i%3)*4}" fill="${['#FFE27A','#fff','#FF8FA3'][i%3]}" text-anchor="middle">✦</text>`).join('')}</g>
+  ${crowd()}</svg>`;
+}
+function sceneTop(girlP){
+  const who = girlP ? girl('top', TROPHY, s.h) : boy('top', TROPHY);
+  const title = girlP ? 'متفوّقة' : 'متفوّق';
+  let steps='';for(let i=0;i<9;i++){const y=300-i*12,w=230-i*17,x=180-w/2;
+    steps+=`<path d="M${x} ${y} h${w} l-5 -12 h${-(w-10)}z" fill="${i%2?'#D9DEE8':'#E8ECF3'}"/><path d="M${x+5} ${y-12} h${w-10}" stroke="#FFE27A" stroke-width="2.2" filter="url(#glow)"/>`;}
+  const leaf=(side)=>Array.from({length:8},(_,k)=>{const deg=150-k*15,a=deg*Math.PI/180,r=40;const cx=(side*Math.sin(a)*r).toFixed(1),cy=(-Math.cos(a)*r).toFixed(1);
+    return `<ellipse cx="${cx}" cy="${cy}" rx="4.2" ry="10" fill="url(#gold)" stroke="#B98200" stroke-width=".6" transform="rotate(${side*(deg-180+35)} ${cx} ${cy})"/>`;}).join('');
+  const conf=Array.from({length:22},(_,k)=>`<rect class="drop" x="${(k*53)%350}" y="${-10-(k*37)%120}" width="6" height="8" rx="1" fill="${['#F5B700','#FFE27A','#fff'][k%3]}" style="animation-delay:${(k%7)*.4}s;animation-duration:${3+(k%4)*.6}s"/>`).join('');
+  return `<svg viewBox="0 0 360 330" preserveAspectRatio="xMidYMax meet">${DEFS}
+  <defs><linearGradient id="daySky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A5FD0"/><stop offset=".6" stop-color="#4EA3F0"/><stop offset="1" stop-color="#CFE9FF"/></linearGradient></defs>
+  <rect y="-200" width="360" height="530" fill="url(#daySky)"/>
+  <g fill="#fff" opacity=".9"><ellipse cx="40" cy="180" rx="50" ry="16"/><ellipse cx="70" cy="168" rx="30" ry="16"/><ellipse cx="320" cy="190" rx="54" ry="15"/><ellipse cx="300" cy="178" rx="26" ry="14"/></g>
+  <g class="rays" style="transform-origin:180px 120px">${Array.from({length:18},(_,k)=>`<path d="M180 120 L${(180+Math.cos(k*Math.PI/9)*240).toFixed(0)} ${(120+Math.sin(k*Math.PI/9)*240).toFixed(0)} L${(180+Math.cos(k*Math.PI/9+.09)*240).toFixed(0)} ${(120+Math.sin(k*Math.PI/9+.09)*240).toFixed(0)}Z" fill="#fff" opacity=".16"/>`).join('')}</g>
+  <circle cx="180" cy="125" r="80" fill="#FFF6C8" opacity=".55" filter="url(#soft)"/>
+  <g transform="translate(58,52)"><g class="orbit"><ellipse rx="44" ry="13" fill="none" stroke="#FFE27A" stroke-width="2" stroke-dasharray="3 5" transform="rotate(-18)" filter="url(#glow)"/></g>
+  <path d="M0 -22 L6.5 -7 L22 -6 L10 4 L14 20 L0 11 L-14 20 L-10 4 L-22 -6 L-6.5 -7Z" fill="url(#gold)" stroke="#fff" stroke-width="1.2" filter="url(#glow)" class="twk"/></g>
+  <g transform="translate(290,66) scale(.9)" filter="url(#glow)">${leaf(1)}${leaf(-1)}
+  <text x="0" y="12" text-anchor="middle" font-size="46" font-weight="900" fill="url(#gold)" stroke="#B98200" stroke-width="1.2" font-family="Cairo" direction="ltr">90</text>
+  <path d="M-44 26 H44 L38 36 L44 46 H-44 L-38 36Z" fill="url(#gold)" stroke="#B98200" stroke-width=".8"/>
+  <text x="0" y="42" text-anchor="middle" font-size="14" font-weight="900" fill="#0F1E4A" font-family="Cairo">التفوق</text></g>
+  ${conf}${steps}
+  <ellipse cx="180" cy="194" rx="52" ry="9" fill="#FFF6C8" filter="url(#glow)"/>
+  <g transform="translate(180,194) scale(.98)"><g class="hero">${who}</g></g>
+  <g transform="translate(180,236)"><path d="M-58 -13 H58 L48 0 L58 13 H-58 L-48 0Z" fill="#D7263D" stroke="#FFE27A" stroke-width="2"/>
+  <text y="6" text-anchor="middle" font-size="18" font-weight="900" fill="#fff" font-family="Cairo">★ ${title} ★</text></g>
+  ${crowd()}</svg>`;
+}
+
+function photoClimb(img){
+  img=img||(s.h?'climb-hijab':'climb-'+(s.f?'girl':'boy'));const isTop=img.startsWith('top')||img==='climb-hijab';
+  const sp=[[18,22],[30,12],[12,40],[64,8],[80,30],[88,14],[46,30],[70,48]].map(([x,y],i)=>`<i style="left:${x}%;top:${y}%;animation-delay:${i*.27}s">✦</i>`).join('');
+  return `<div class="photo${isTop?' top':''}"><img src="${img}.webp" alt=""><div class="halo"></div><div class="sparks">${sp}</div></div>`;
+}
+function render(){
+  if(!s){card.innerHTML=`<div class="face cover" style="cursor:default;justify-content:center"><div class="none">✨ بطاقة تميّز ✨<br>افتحوا الرابط الخاص بكم الذي وصلكم من مربيتكم</div></div>`;return;}
+  const sp=[[8,10],[84,6],[14,52],[88,46],[6,80],[90,78],[50,4]].map(([x,y],i)=>`<span class="spark" style="left:${x}%;top:${y}%;animation-delay:${i*.3}s">✦</span>`).join('');
+  const cover = s.top
+    ? g(`مبروك التفوّق! لقد بلغتَ القمة، وتفوّقك يستحق أن يُحتفل به`,`مبروك التفوّق! لقد بلغتِ القمة، وتفوّقكِ يستحق أن يُحتفل به`)
+    : g(`أنت أقرب إلى القمة مما تتخيّل، وعندي لك رسالة خاصة`,`أنتِ أقرب إلى القمة مما تتخيّلين، وعندي لكِ رسالة خاصة`);
+  const tapTxt = g('المس البطاقة','المسي البطاقة');
+  const inner = s.top
+    ? {h:`${s.n}، أنتَ على القمة!`.replace('أنتَ',g('أنتَ','أنتِ')),
+       p:g(`بلغتَ علامة التفوّق بجدّك واجتهادك، والجميع يصفّق لك اليوم. أنا فخورة بك، ودعمي لك مستمر دائمًا.`,
+           `بلغتِ علامة التفوّق بجدّكِ واجتهادكِ، والجميع يصفّق لكِ اليوم. أنا فخورة بكِ، ودعمي لكِ مستمر دائمًا.`),
+       k:g('حافظ على تألّقك، واستمر في الصعود!','حافظي على تألّقكِ، واستمري في الصعود!')}
+    : {h:`${s.n}، القمة على بُعد خطوة!`,
+       p:`${s.x} ${g('دليلٌ على قدرتك الكبيرة. خطوة واحدة تفصلك عن علامة التفوّق 90، والجميع يصفّق لك. أنا واثقة أنك ستصل!','دليلٌ على قدرتكِ الكبيرة. خطوة واحدة تفصلكِ عن علامة التفوّق 90، والجميع يصفّق لكِ. أنا واثقة أنكِ ستصلين!')}`,
+       k:g('عاهِد نفسك أن تثابر وتستمر','عاهدي نفسكِ أن تثابري وتستمري')};
+  card.innerHTML = `
+  <div class="face cover" id="cover" role="button" tabindex="0" aria-label="${tapTxt}">${sp}
+    <div class="hello">${g('رسالة خاصة إلى البطل','رسالة خاصة إلى البطلة')}</div>
+    <div class="badge">${s.top?CROWN:MEDAL}</div>
+    <div class="name"></div>
+    <div class="msg">${cover}</div>
+    <button class="tap" id="tap">👆 ${tapTxt}</button>
+    <div class="from">مع محبة مربّيتك منى مصطفى · الثامن ج</div>
+  </div>
+  <div class="face inside">
+    <button class="again" id="again">↻ ${g('شاهِد مرة أخرى','شاهدي مرة أخرى')}</button>
+    <div class="scene" style="background:${s.top?"#5AB0F5":"#4A90E2"}"><div class="rank">${s.top?`<div><small>المرتبة</small><b>${s.r}</b></div>`:`<div class="near"><b>★</b><small>خطوة للقمة</small></div>`}</div>${s.top?photoClimb(s.f?"top-girl":"top-boy"):photoClimb()}<canvas id="cf"></canvas></div>
+    <div class="text"><h2></h2><p>${inner.p}</p><span class="pledge">${inner.k}</span></div>
+  </div>`;
+  card.querySelector('.name').textContent=s.n;
+  card.querySelector('.text h2').textContent=inner.h;
+  document.title='بطاقة تميّز · '+s.n;
+  const open=()=>{card.classList.add('open');sound();setTimeout(confetti,500);};
+  document.getElementById('cover').addEventListener('click',open);
+  document.getElementById('cover').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')open();});
+  document.getElementById('again').addEventListener('click',e=>{e.stopPropagation();
+    const sc=card.querySelector('.scene svg');const c=sc.cloneNode(true);sc.replaceWith(c);sound();confetti();});
+}
+
+let ctx;
+function sound(){
+  try{
+    ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();ctx.resume();
+    const T=ctx.currentTime+.08, E=.22, out=ctx.createGain();out.gain.value=.55;
+    const comp=ctx.createDynamicsCompressor();out.connect(comp);comp.connect(ctx.destination);
+    const hz=m=>261.63*Math.pow(2,m/12);
+    // soft mallet (marimba / glockenspiel)
+    const bell=(m,t,d,v,bright)=>{[[1,1],[4,bright?.25:.12],[10,bright?.06:0]].forEach(([mul,amp])=>{if(!amp)return;
+      const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=hz(m)*mul;
+      g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v*amp,t+.008);g.gain.exponentialRampToValueAtTime(.0005,t+Math.max(.35,d*1.6)/(mul>1?2.5:1));
+      o.connect(g);g.connect(out);o.start(t);o.stop(t+d*1.7+.1);});};
+    const pluck=(m,t,d,v)=>{const o=ctx.createOscillator(),g=ctx.createGain(),lp=ctx.createBiquadFilter();o.type='triangle';o.frequency.value=hz(m);
+      lp.type='lowpass';lp.frequency.value=900;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.01);g.gain.exponentialRampToValueAtTime(.001,t+d);
+      o.connect(lp);lp.connect(g);g.connect(out);o.start(t);o.stop(t+d+.05);};
+    const pad=(ms,t,d,v)=>ms.forEach(m=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type='triangle';o.frequency.value=hz(m);
+      g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.15);g.gain.setValueAtTime(v,t+d-.15);g.gain.linearRampToValueAtTime(0,t+d);
+      o.connect(g);g.connect(out);o.start(t);o.stop(t+d+.05);});
+    const nb=ctx.createBuffer(1,ctx.sampleRate*.08,ctx.sampleRate),nd=nb.getChannelData(0);
+    for(let i=0;i<nd.length;i++)nd[i]=(Math.random()*2-1)*Math.pow(1-i/nd.length,6);
+    const clap=(t,v,f)=>{const b=ctx.createBufferSource(),bp=ctx.createBiquadFilter(),g=ctx.createGain();b.buffer=nb;bp.type='bandpass';bp.frequency.value=f||1400;bp.Q.value=1.2;g.gain.value=v;b.connect(bp);bp.connect(g);g.connect(out);b.start(t);};
+    // original cheerful tune, [note, eighths]
+    const mel=[[16,1],[19,1],[21,1],[19,1],[16,1],[12,1],[14,2],
+               [16,1],[19,1],[21,1],[24,1],[21,1],[19,1],[16,2],
+               [17,1],[21,1],[24,1],[21,1],[19,1],[16,1],[14,1],[16,1],
+               [19,1],[16,1],[14,1],[12,1],[16,1],[19,1],[24,4]];
+    if(s.top) mel.push([28,1],[31,1],[36,4]);
+    let t=T;mel.forEach(([m,l])=>{bell(m,t,l*E,.32,s.top);t+=l*E;});
+    const bars=[[[0,4,7],-12],[[-3,0,4],-15],[[-7,-3,0],-19],[[-5,-1,2],-17]];
+    bars.forEach(([ch,root],i)=>{const bt=T+i*8*E;pad(ch.map(x=>x+12),bt,8*E,.035);
+      for(let k=0;k<8;k+=2)pluck(root+(k%4?7:0),bt+k*E,E*1.8,.22);
+      [2,6].forEach(k=>clap(bt+k*E,.35));});
+    const end=T+32*E;pad([0,4,7,12].map(x=>x+12),end,s.top?2.4:1.6,.04);pluck(-12,end,1.2,.25);
+    // gentle cheer at the end
+    for(let i=0;i<120;i++){const at=end+Math.random()*2.2;clap(at,.12*Math.min(1,(end+2.2-at)/1.2),900+Math.random()*1500);}
+  }catch(e){}
+}
+
+function confetti(){
+  const cv=document.getElementById('cf');if(!cv)return;
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  const r=cv.getBoundingClientRect(),dpr=devicePixelRatio||1;cv.width=r.width*dpr;cv.height=r.height*dpr;
+  const c=cv.getContext('2d');c.scale(dpr,dpr);
+  const cols=['#D7263D','#1E4FBF','#F5B700','#FFE27A','#ffffff','#7CC6FE'];
+  const P=Array.from({length:s.top?160:110},()=>({x:Math.random()*r.width,y:-20-Math.random()*r.height,w:5+Math.random()*6,h:8+Math.random()*8,
+    vy:1.5+Math.random()*2.5,vx:-1+Math.random()*2,a:Math.random()*6,va:-.15+Math.random()*.3,c:cols[Math.random()*cols.length|0]}));
+  let f=0;
+  (function step(){c.clearRect(0,0,r.width,r.height);
+    P.forEach(p=>{p.y+=p.vy;p.x+=p.vx+Math.sin((f+p.a*20)/20)*.6;p.a+=p.va;
+      c.save();c.translate(p.x,p.y);c.rotate(p.a);c.fillStyle=p.c;c.fillRect(-p.w/2,-p.h/2,p.w,p.h*Math.abs(Math.cos(p.a)));c.restore();});
+    if(++f<360)requestAnimationFrame(step);else c.clearRect(0,0,r.width,r.height);})();
+}
+
+render();
+addEventListener('hashchange',()=>location.reload());
+}
+</script>
+</body>
+</html>
